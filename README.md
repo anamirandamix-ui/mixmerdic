@@ -1,4 +1,4 @@
-# mixmerdic# Mix Medic — Projeto de agentes comerciais
+# Mix Medic — Projeto de agentes comerciais
 
 Este repositório documenta a equipe de agentes que apoia vendas para órgãos públicos e hospitais. O projeto atende duas operações: Território HV, para aquisição e locação de equipamentos hospitalares, e Mix Medic, para insumos, higiene, limpeza e descartáveis. Cada operação mantém seus próprios dados, filas e registros comerciais.
 
